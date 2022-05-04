@@ -1,0 +1,1 @@
+Armor mitigation is calculated as follows: 0.33% * AR, 0.66% * AR.
